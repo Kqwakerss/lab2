@@ -1,0 +1,16 @@
+.text-style{
+ font-size: 46px;
+ margin: 100;
+ padding: 0;
+ border: 2px solid red;
+ text-align: center;
+ width: 400px;
+ height: 199px;
+ background-color: black;
+ color: white;
+ cursor: pointer;
+}
+
+.header-hover:hover{
+    background-color: rgb(65, 65, 65);
+}
